@@ -1,0 +1,125 @@
+:root {
+    --background-color: rgb(131, 145, 172);
+    --main-color: rgb(166, 28, 28);
+    --secondary-color: rgb(14, 77, 11);
+    --border-radius: 50px;
+    --box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+}
+
+@font-face {
+    font-family: "title-font";
+    src: url(fonts/Limelight/Limelight-Regular.ttf);
+}
+
+@font-face {
+    font-family: "sale-font";
+    src: url(fonts/Fugaz_One/FugazOne-Regular.ttf);
+}
+
+@font-face {
+    font-family: "main-font";
+    src: url(fonts/Sofia_Sans_Condensed/static/SofiaSansCondensed-Black.ttf);
+}
+
+@font-face {
+    font-family: "main-font-italic";
+    src: url(fonts/Sofia_Sans_Condensed/SofiaSansCondensed-Italic-VariableFont_wght.ttf);
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+header {
+    font-family: "title-font";
+    font-size: 40px;
+    height: 200px;
+    padding-left: 10px;
+    padding-top: 5px;
+    background-color: var(--main-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    text-align: center;
+}
+
+main {
+    font-family: "main-font";
+    font-size: 20px;
+    height: 900px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+section {
+    border: 10px;
+}
+
+.cta {
+    width: 50%;
+    border-radius: var(--border-radius);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border: 5px;
+    border-color: black;
+}
+
+.cta-img {
+    width: 100%;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    opacity: 0.5;
+}
+
+.cta-text {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.cta-button {
+    width: 400px;
+    height: auto;
+    font-family: "sale-font";
+    font-size: 20px;
+    background-color: darkorange;
+    padding: 20px;
+    border-radius: 10px;
+    border-color: blue;
+    cursor: pointer;
+    transition-duration: 0.5s;
+}
+
+.cta-button:hover {
+    background-image: radial-gradient(lightyellow, darkorange);
+}
+
+.products {
+    background-color: var(--main-color);
+    font-family: "sale-font";
+    text-align: center;
+    border-radius: var(--border-radius);
+    padding: 50px;
+    display: flex;
+    gap: 5%;
+}
+
+.product {
+    width: 250px;
+}
+
+.product-img {
+    width: 100%;
+}
