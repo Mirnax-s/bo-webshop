@@ -32,8 +32,9 @@ body {
 }
 
 header {
+    width: 80%;
     font-family: "title-font";
-    font-size: 40px;
+    font-size: 300%;
     height: 200px;
     padding-left: 10px;
     padding-top: 5px;
@@ -41,6 +42,11 @@ header {
     border-radius: var(--border-radius);
     box-shadow: var(--box-shadow);
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
 }
 
 main {
@@ -85,8 +91,8 @@ section {
 }
 
 .btn-group {
-  display: flex;
-  flex-wrap: wrap;
+    display: flex;
+    flex-wrap: wrap;
 }
 
 .cta-button {
@@ -113,11 +119,13 @@ section {
     border-radius: var(--border-radius);
     padding: 50px;
     display: flex;
-    gap: 5%;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
 }
 
 .product {
-    width: 250px;
+    width: calc(20% - 20px);
 }
 
 .product-img {
