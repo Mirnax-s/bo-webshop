@@ -112,6 +112,32 @@ section {
     background-image: radial-gradient(lightyellow, darkorange);
 }
 
+.filters {
+    display: flex;
+    border-radius: var(--border-radius);
+    background-color: var(--main-color);
+    justify-content: space-around;
+}
+
+.filterButton {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    height: auto;
+    font-family: "main-font";
+    font-size: large;
+    background-color: rgb(179, 171, 171);
+    margin: 20px;
+    border-radius: 10px;
+    border-color: black;
+    cursor: pointer;
+}
+
+.filterButton:hover {
+    background-color: rgb(207, 207, 207);
+}
+
 .products {
     background-color: var(--main-color);
     font-family: "sale-font";
